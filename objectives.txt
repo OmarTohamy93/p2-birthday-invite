@@ -1,0 +1,8 @@
+This is a project that must contain the following:
+1- h1 => title
+2- h2 => Birthday date
+3- image representing the birthday theme
+4- ul => what everyone should bring with
+5- a tag => location of the party 
+url ="https://www.google.com/maps/place/Kasr+Al-Ainy+Hospital/@30.0316794,31.2234915,17z/data=!3m1!4b1!4m6!3m5!1s0x14584732119e2793:0x453fe76754c0176c!8m2!3d30.0316748!4d31.2260664!16s%2Fg%2F11cn6gwfwv?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D"
+#good luck
